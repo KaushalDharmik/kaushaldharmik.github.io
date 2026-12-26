@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kaushal Dharmik | AI/ML Portfolio</title>
+    <meta property="og:title" content="Kaushal Dharmik | AI/ML Portfolio">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="AI/ML applications and selected projects by Kaushal Dharmik, a final-year Computer Engineering student at GEC Gandhinagar.">
+    <meta property="og:image" content="./assets/og.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kaushal Dharmik, final-year Computer Engineering student building AI/ML applications">
+    <meta name="description" content="AI/ML applications and selected projects by Kaushal Dharmik, a final-year Computer Engineering student at GEC Gandhinagar.">
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono&amp;family=Manrope:wght@700;800&amp;display=swap">
+    <script src="./main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="container" aria-label="Main">
+        <a class="logo" href="#top" aria-label="KD. Kaushal Dharmik home">KD<span>.</span></a>
+        <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links" hidden>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path d="M2 6h20M2 12h20M2 18h20" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </button>
+        <div id="links">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a class="button outline" data-link="resume" hidden>Resume <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section id="hero" aria-labelledby="name">
+        <div class="container intro">
+          <div>
+            <p class="badge">Open to AI/ML internships</p>
+            <h1 id="name">Kaushal <em>Dharmik</em></h1>
+            <p class="summary">Final-year B.E. Computer Engineering student building AI/ML applications.</p>
+            <div class="actions">
+              <a class="button" href="#work">View work <span aria-hidden="true">↓</span></a>
+              <a class="button outline" data-link="resume" download hidden>Download resume <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="social">
+              <a data-link="github" hidden>GitHub ↗</a>
+              <a data-link="linkedin" hidden>LinkedIn ↗</a>
+            </div>
+          </div>
+          <img class="art" src="./assets/knot.svg" width="540" height="500" fetchpriority="high" alt="">
+        </div>
+      </section>
+
+      <section id="work" aria-labelledby="work-title">
+        <div class="container">
+          <p class="label"><span>01</span> / Selected work</p>
+          <h2 id="work-title">Things I've <em>built</em></h2>
+          <article>
+            <img src="./assets/documind.svg" alt="" width="600" height="440">
+            <div class="details">
+              <p class="status" data-status="documind" hidden></p>
+              <h3>DocuMindAI</h3>
+              <p>I built a retrieval-augmented generation (RAG) app for answering questions about documents. It retrieves relevant passages before generating a response.</p>
+              <ul class="tags">
+                <li>FastAPI</li><li>LangChain</li><li>FAISS</li><li>React</li><li>Vite</li>
+              </ul>
+              <div class="actions">
+                <a data-link="documindCode" hidden>Code ↗</a>
+                <a data-link="documindDemo" hidden>Demo ↗</a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <img src="./assets/credit.svg" alt="" width="600" height="440" loading="lazy">
+            <div class="details">
+              <p class="status">In progress</p>
+              <h3>Credit Risk Prediction Engine</h3>
+              <p>To prepare Lending Club data for credit risk analysis, I designed a PostgreSQL schema and built a CSV import. The data ingestion stage is complete.</p>
+              <ul class="tags">
+                <li>PostgreSQL</li><li>CSV</li>
+              </ul>
+              <div class="actions">
+                <a data-link="creditCode" hidden>Code ↗</a>
+                <a data-link="creditDemo" hidden>Demo ↗</a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <img src="./assets/crowdflow.svg" alt="" width="600" height="440" loading="lazy">
+            <div class="details">
+              <p class="status" data-status="crowdflow" hidden></p>
+              <h3>CrowdFlow</h3>
+              <p>I worked on crowd management for events, using the MERN stack and Socket.IO. CrowdFlow supports bookings with QR codes.</p>
+              <ul class="tags">
+                <li>MERN</li><li>Socket.IO</li><li>MongoDB Atlas</li>
+              </ul>
+              <div class="actions">
+                <a data-link="crowdflowCode" hidden>Code ↗</a>
+                <a data-link="crowdflowDemo" hidden>Demo ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-title">
+        <div class="container split">
+          <div>
+            <p class="label"><span>02</span> / About</p>
+            <h2 id="about-title">Rooted in <em>questions</em></h2>
+            <p>I'm in my final year of Computer Engineering at GEC Gandhinagar. My projects explore how to retrieve information from documents, prepare lending data for analysis and manage crowds at events.</p>
+            <dl>
+              <div><dt>Education</dt><dd>B.E. Computer Engineering<br>GEC Gandhinagar, 2027</dd></div>
+              <div><dt>Location</dt><dd>Gandhinagar</dd></div>
+            </dl>
+          </div>
+          <dl class="skills">
+            <div><dt>Languages</dt><dd>Python (FastAPI), JavaScript (MERN), SQL (PostgreSQL)</dd></div>
+            <div><dt>AI/ML</dt><dd>RAG, LangChain, FAISS</dd></div>
+            <div><dt>Web and data</dt><dd>FastAPI, React, Express, Node.js, Socket.IO, MongoDB, PostgreSQL</dd></div>
+            <div><dt>Tools</dt><dd>Vite, MongoDB Atlas</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <div class="container split">
+          <div>
+            <p class="label"><span>03</span> / Experience</p>
+            <h2 id="experience-title">Leadership &amp; <em>recognition</em></h2>
+          </div>
+          <ul class="experience-list">
+            <li><h3>Documentation and Research Lead</h3>E-Cell</li>
+            <li><h3>NEC 2nd Runner-Up</h3>IIT Bombay E-Summit</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <div class="container split">
+          <div>
+            <p class="label"><span>04</span> / Contact</p>
+            <h2 id="contact-title">Let's <em>talk</em></h2>
+            <a data-link="email" hidden></a>
+            <div class="social">
+              <a data-link="linkedin" hidden>LinkedIn ↗</a>
+              <a data-link="github" hidden>GitHub ↗</a>
+            </div>
+          </div>
+          <form action="https://api.web3forms.com/submit" method="post">
+            <input type="hidden" name="access_key" value="">
+            <input type="checkbox" name="botcheck" hidden>
+            <label>Name<input name="name" autocomplete="name" pattern=".*\S.*" title="Enter your name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+            <label>Message<textarea name="message" rows="4" minlength="20" maxlength="2000" required aria-describedby="length"></textarea></label>
+            <small id="length">20–2,000 characters</small>
+            <button class="button" type="submit" disabled>Send message <span aria-hidden="true">↗</span></button>
+            <p role="status">Message sending is currently unavailable.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container">
+      <span>© <time>2026</time> Kaushal Dharmik</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

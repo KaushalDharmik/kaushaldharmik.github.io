@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1" fill="#161614" opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="440" fill="#E9E3D5"/>
+  <rect width="600" height="440" fill="url(#dots)"/>
+  <g stroke="#161614" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#FFFDF8">
+    <g transform="rotate(-12 300 220)">
+      <rect x="177" y="104" width="196" height="252" rx="12" fill="#161614"/>
+      <rect x="190" y="89" width="196" height="252" rx="12" fill="#D7F264"/>
+      <rect x="203" y="74" width="196" height="252" rx="12"/>
+      <path d="M228 109h66" stroke-width="10"/>
+      <path d="M228 150h142m-142 17h115m-115 17h138m-138 35h142m-142 17h68m-68 17h134m-134 17h120m-120 17h55"/>
+    </g>
+    <path d="M385 270l61 62" stroke-width="24"/>
+    <circle cx="350" cy="234" r="66" fill="#D65621"/>
+    <circle cx="350" cy="234" r="54"/>
+    <g transform="rotate(-12 350 234)">
+      <path d="M307 234h82" stroke="#D7F264" stroke-width="19"/>
+      <path d="M316 209h61m-71 25h83m-70 25h63" stroke-width="5"/>
+    </g>
+  </g>
+</svg>
