@@ -12,7 +12,10 @@ Push to `main`. In **Settings → Pages**, choose **Deploy from a branch**, sele
 
 ## Launch checklist
 
-- [ ] Add `docs/assets/resume.pdf`. Set the résumé path, email, GitHub, LinkedIn and all project Code and Demo links in `docs/main.js`.
-- [ ] Replace `TODO_ACCESS_KEY` with the public Web3Forms key. Test delivery and the error email. Sending is disabled until configured.
-- [ ] Confirm languages and the status, contributions and results for DocuMindAI and CrowdFlow. Replace the three project illustrations with screenshots and add alt text.
-- [ ] Once the published address is confirmed, set the canonical URL, `og:url` and absolute `og:image`. Check the social preview, nested 404 links and Lighthouse on the live site.
+- [x] Configure résumé, email, GitHub and LinkedIn links in `docs/main.js`.
+- [x] Hide unavailable project links and statuses. Keep the existing project illustrations.
+- [x] Configure Web3Forms and verify the email fallback when the key is blank.
+- [x] Set canonical and Open Graph URLs for `https://kaushaldharmik.github.io/`.
+- [x] Check the public résumé for phone numbers and home addresses.
+- [ ] Verify the LinkedIn profile and live form delivery.
+- [ ] Check the deployed résumé, social preview, nested 404 page and Lighthouse scores.

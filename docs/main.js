@@ -1,9 +1,8 @@
-// TODO Fill in the missing links and project statuses from the README.
 const links = {
-  resume: "",
-  github: "",
-  linkedin: "",
-  email: "",
+  resume: "./assets/resume.pdf",
+  github: "https://github.com/KaushalDharmik",
+  linkedin: "https://www.linkedin.com/in/kaushal-dharmik/",
+  email: "dharmikkaushal@gmail.com",
   documindCode: "",
   documindDemo: "",
   creditCode: "",
@@ -63,11 +62,11 @@ document.addEventListener("keydown", event => {
   }
 });
 
-const accessKey = "TODO_ACCESS_KEY";
+const accessKey = "ed511ab1-7176-4e7b-8b20-7dd900580d2b";
 const form = document.querySelector("#contact form");
 const submit = form.querySelector("button");
 const notice = form.querySelector("[role=status]");
-const configured = accessKey.trim() !== "" && !accessKey.startsWith("TODO_");
+const configured = accessKey.trim() !== "";
 
 function showError(message) {
   notice.textContent = message;
@@ -80,11 +79,9 @@ function showError(message) {
 }
 
 if (configured) {
-  form.elements.access_key.value = accessKey;
+  form.elements.access_key.value = accessKey.trim();
+  form.hidden = false;
   submit.disabled = false;
-  notice.textContent = "";
-} else {
-  showError("Message sending is currently unavailable.");
 }
 
 form.addEventListener("submit", async event => {

@@ -38,12 +38,13 @@
       <a href="./">Back to portfolio</a>
     </main>
     <script>
-      // GitHub Pages project sites include the repository in the path.
-      const folders = location.pathname.split("/").slice(1, -1);
-      const project = location.hostname.endsWith(".github.io") && folders.length > 0;
-      if (location.protocol !== "file:") {
-        document.querySelector("a").href = "../".repeat(folders.length - Number(project)) + "./";
-      }
+      const depth = location.protocol === "file:" ? 0 : location.pathname.split("/").length - 2;
+      const home = "../".repeat(depth) || "./";
+      document.querySelector("a").href = home;
+      const icon = document.createElement("link");
+      icon.rel = "icon";
+      icon.href = home + "assets/favicon.svg";
+      document.head.append(icon);
     </script>
   </body>
 </html>
